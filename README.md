@@ -77,25 +77,13 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JoniLavorat&background=0d1117&ring=00ff88&fire=00ff88&currStreakLabel=00ff88&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&hide_border=true" alt="Sequência de contribuições"/>
 </p>
 
-
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./assets/momentum.dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./assets/momentum.light.svg"
-    />
-    <img
-      src="./assets/momentum.dark.svg"
-      alt="Gráfico de atividade do GitHub"
-      width="100%"
-    />
-  </picture>
+  <img
+    src="./assets/activity-90d.svg"
+    width="100%"
+    alt="Atividade dos últimos 90 dias"
+  />
 </p>
-
 
 ---
 
