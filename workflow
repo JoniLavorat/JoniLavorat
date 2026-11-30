@@ -1,5 +1,5 @@
 
-name: Generate GitHub Snake
+name: Generate Activity Graph
 
 on:
   schedule:
@@ -10,6 +10,9 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "README.md"
+      - ".github/workflows/activity-graph.yml"
 
 permissions:
   contents: write
@@ -19,18 +22,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: JoniLavorat
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+      - name: Checkout repository
+        uses: actions/checkout@v7
 
-      - name: Publish snake animation
-        uses: crazy-max/ghaction-github-pages@v4.2.0
+      - name: Generate activity graph
+        uses: seijikohara/profile-cards-action@v1
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: JoniLavorat
+          cards: momentum
+          output-dir: assets
+          themes: light,dark
+          palette: green
+          commit: true
