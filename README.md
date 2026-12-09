@@ -1,7 +1,7 @@
 <!--
   PROFILE README — Walter Lavorat
   Visual concept: UNIX / Bell Labs / C / 1970s computing
-  IMPORTANT: keep the assets/ folder beside this README.md.
+  Keep the assets/ folder beside this README.md.
 -->
 
 <p align="center">
@@ -53,7 +53,7 @@ Tenho desenvolvido projetos práticos com **C, Python e SQL**, explorando progra
 
 | Área | Tecnologias e conceitos |
 |---|---|
-| Linguagens | `C` · `Python` · `SQL` |
+| Linguagens | `C` · `Python` · `SQL` · fundamentos de JavaScript |
 | Banco de dados | `MySQL` · modelagem relacional · operações CRUD |
 | C e terminal | `GCC` · `Clang` · `stdio.h` · entrada e saída |
 | Desenvolvimento | funções · estruturas de controle · validação · modularização |
@@ -67,40 +67,62 @@ A tradição de Bell Labs, os sistemas UNIX e a obra de Dennis Ritchie são refe
 
 ## `04` — PROJETOS SELECIONADOS
 
-### 🧩 [Tetris em C](https://github.com/JoniLavorat/tetris-em-c)
+### Sistemas e programação em C
 
-Jogo para terminal desenvolvido em C padrão, sem dependências externas. Implementa representação de peças, movimento, rotação, colisões e remoção de linhas. O projeto inclui uma versão comentada para estudo.
+**[Tetris em C](https://github.com/JoniLavorat/tetris-em-c)**
+
+Jogo para terminal desenvolvido em C11, sem dependências externas. Implementa peças, movimento, rotação, colisões e remoção de linhas. Inclui uma versão comentada para estudo.
 
 `C11` `GCC` `Clang` `Terminal I/O`
 
 ```sh
-clang -std=c11 -Wall -Wextra -Wpedantic tetris.c -o tetris
+make
 ./tetris
 ```
 
-### 💻 [Sistema Bancário Simples](https://github.com/JoniLavorat/Sistema-Banc-rio-Simples)
+**[Sistema Bancário Simples](https://github.com/JoniLavorat/Sistema-Banc-rio-Simples)**
 
-Aplicação de console com autenticação simples e operações de consulta de saldo, depósito e saque. Explora decomposição em funções, validação de entradas e regras de negócio.
+Aplicação de console com autenticação demonstrativa e operações de consulta de saldo, depósito e saque. Explora funções, ponteiros, validação de entradas e regras de negócio.
 
 `C` `Functions` `Input Validation` `Control Flow`
 
-### 🚦 [Simulação de Semáforo](https://github.com/JoniLavorat/Semaforo)
+**[Simulação de Semáforo](https://github.com/JoniLavorat/Semaforo)**
 
 Simulação em C com estados sequenciais, contagem regressiva, temporização e códigos ANSI para colorir a saída no terminal.
 
-`C` `ANSI Escape Codes` `Terminal` `Time Control`
+`C` `ANSI Escape Codes` `Terminal` `POSIX`
 
-### 🗄️ [Banco de Dados — Academia Monstro](https://github.com/JoniLavorat/Banco-de-Dados-Academia-Monstro)
+**[Banco de Dados — Academia Monstro](https://github.com/JoniLavorat/Banco-de-Dados-Academia-Monstro)**
 
 Projeto relacional para cadastro e consulta de alunos, com operações de criação, leitura, atualização e exclusão de registros.
 
 `MySQL` `SQL` `Relational Modeling` `CRUD`
 
-### 🐍 [Gerador e Validador de CPF](https://github.com/JoniLavorat/Projeto-de-Estudo)
+### Aplicações e desenvolvimento web
 
-Estudo em Python sobre algoritmos, cálculo dos dígitos verificadores e validação de dados.
+**[Gerador e Validador de CPF](https://github.com/JoniLavorat/Projeto-de-Estudo)**
 
-`Python` `Algorithms` `Data Validation`
+Exercícios de algoritmo em Python e uma pequena interface web para gerar e verificar dígitos de CPF em ambiente de testes.
+
+`Python` `JavaScript` `HTML` `Algorithms`
+
+**[Validador de Senhas](https://github.com/JoniLavorat/Validador-de-senhas)**
+
+Interface web que avalia critérios de complexidade em tempo real, acompanhada de um exercício equivalente em Python.
+
+`Python` `HTML` `CSS` `JavaScript`
+
+**[Pokédex Iterativa](https://github.com/JoniLavorat/Pokedex-Iterativa)**
+
+Aplicação web que consulta a PokéAPI e apresenta busca e navegação entre Pokémon.
+
+`JavaScript` `REST API` `HTML` `CSS`
+
+**[Guitar Shop](https://github.com/JoniLavorat/Guitar-Shop)** · **[Projeto ONG](https://github.com/JoniLavorat/projeto-ong)**
+
+Projetos front-end com foco em estruturação de páginas, navegação, responsividade, interação e acessibilidade.
+
+`HTML` `CSS` `JavaScript` `UI/UX`
 
 ## `05` — UM PROGRAMA, UMA IDEIA
 
