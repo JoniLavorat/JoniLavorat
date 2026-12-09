@@ -12,11 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JoniLavorat/tetris-em-c">Projeto principal: Tetris em C</a>
+  <a href="https://github.com/JoniLavorat?tab=repositories">Repositórios</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/JoniLavorat?tab=repositories">Todos os repositórios</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/walter-lavorat">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/walter-lavorat">Meu LinkedIn</a>
 </p>
 
 ---
@@ -39,8 +37,10 @@ Utilizo projetos práticos para consolidar conceitos, exercitar a organização 
 
 ## Projetos selecionados
 
-### [Tetris em C](https://github.com/JoniLavorat/tetris-em-c) — projeto principal
+### [Tetris em C](https://github.com/JoniLavorat/tetris-em-c)
 Jogo de terminal desenvolvido em C11. Implementa geração de peças, movimentação, rotação, detecção de colisões e remoção de linhas. Inclui instruções de compilação com GCC e Clang e workflow de CI para verificar a compilação.
+
+**Repositório:** [github.com/JoniLavorat/tetris-em-c](https://github.com/JoniLavorat/tetris-em-c)
 
 **Tecnologias:** C11 · GCC · Clang · Make · GitHub Actions
 
@@ -71,9 +71,9 @@ Aprofundando conhecimentos em **C, estruturas de dados, algoritmos, sistemas ope
 ## Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/walter-lavorat">LinkedIn — linkedin.com/in/walter-lavorat</a><br />
-  <a href="https://github.com/JoniLavorat">GitHub — github.com/JoniLavorat</a><br />
-  <a href="https://github.com/JoniLavorat?tab=repositories">Portfólio de repositórios</a>
+  <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/walter-lavorat">linkedin.com/in/walter-lavorat</a><br />
+  <strong>GitHub:</strong> <a href="https://github.com/JoniLavorat">github.com/JoniLavorat</a><br />
+  <strong>Repositórios:</strong> <a href="https://github.com/JoniLavorat?tab=repositories">ver projetos no GitHub</a>
 </p>
 
 ---
