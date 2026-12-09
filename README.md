@@ -1,164 +1,72 @@
-<!--
-  PROFILE README — Walter Lavorat
-  Visual concept: UNIX / Bell Labs / C / 1970s computing
-  Keep the assets/ folder beside this README.md.
--->
+<!-- Perfil profissional | Identidade visual UNIX -->
 
 <p align="center">
-  <img src="./assets/terminal-header.gif" alt="Walter Lavorat — terminal animado inspirado em UNIX" width="100%" />
+  <img src="./assets/terminal-header.gif" alt="Walter Lavorat — identidade UNIX" width="100%" />
+</p>
+
+<h1 align="center">Walter Lavorat</h1>
+<p align="center">
+  <strong>Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação</strong><br />
+  <code>C</code> · <code>Python</code> · <code>SQL</code>
 </p>
 
 <p align="center">
-  <strong>C · PYTHON · SQL</strong><br />
-  <sub>Systems fundamentals · Back-end development · Terminal applications</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/JoniLavorat">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/JoniLavorat?tab=repositories">Projetos</a>
+  <a href="https://github.com/JoniLavorat?tab=repositories">Repositórios</a>
+  ·
+  <a href="https://github.com/JoniLavorat/tetris-em-c">Projeto em destaque: Tetris em C</a>
 </p>
 
 ---
 
-## `01` — IDENTIFICAÇÃO
+## Perfil
 
-```text
-$ whoami
-walter-lavorat
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em **programação em C, lógica de programação, Python e bancos de dados SQL**. Desenvolvo projetos práticos para fortalecer fundamentos de programação, organização de código, validação de dados e resolução de problemas.
 
-$ cat profile.txt
-Name      : Walter Joni Alves Lavorat
-Education : Análise e Desenvolvimento de Sistemas
-Focus     : C, Python, SQL, back-end e fundamentos de sistemas
-Location  : São Paulo, Brasil
-```
+## Competências
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, interessado em compreender como o software funciona desde seus fundamentos: lógica, estruturas de dados, organização do código, entrada e saída, persistência e execução de programas.
-
-Tenho desenvolvido projetos práticos com **C, Python e SQL**, explorando programação estruturada, modularização, validação de dados e aplicações executadas no terminal.
-
-## `02` — PRINCÍPIOS DE ENGENHARIA
-
-- **Simplicidade:** resolver problemas com estruturas claras e objetivas.
-- **Fundamentos:** compreender tipos, memória, funções, fluxo de controle e dados.
-- **Confiabilidade:** validar entradas e tratar cenários inesperados.
-- **Prática:** transformar conceitos de programação em aplicações executáveis.
-
-## `03` — LINGUAGENS & FERRAMENTAS
-
-<p align="center">
-  <img src="./assets/language-stack.svg" alt="Ícones de C, Python, MySQL, Git e GitHub" width="100%" />
-</p>
-
-| Área | Tecnologias e conceitos |
+| Área | Tecnologias / conhecimentos |
 |---|---|
-| Linguagens | `C` · `Python` · `SQL` · fundamentos de JavaScript |
-| Banco de dados | `MySQL` · modelagem relacional · operações CRUD |
-| C e terminal | `GCC` · `Clang` · `stdio.h` · entrada e saída |
-| Desenvolvimento | funções · estruturas de controle · validação · modularização |
-| Ferramentas | `Git` · `GitHub` · `VS Code` |
+| Linguagens | C · Python · SQL · JavaScript (fundamentos) |
+| Banco de dados | MySQL · SQL · modelagem relacional · CRUD |
+| Desenvolvimento | lógica · funções · estruturas de controle · validação |
+| Ferramentas | Git · GitHub · VS Code · GCC |
 
-### Temas de estudo
+## Projetos em destaque
 
-`UNIX philosophy` · `C clássico` · `Assembly` · `Computer Architecture` · `Operating Systems` · `Command-line Interfaces`
+### [Tetris em C](https://github.com/JoniLavorat/tetris-em-c)
+Jogo de terminal desenvolvido em C, com implementação de peças, movimentação, rotação, colisões e remoção de linhas.
 
-A tradição de Bell Labs, os sistemas UNIX e a obra de Dennis Ritchie são referências conceituais para este perfil. UNIX, Assembly e arquitetura de computadores aparecem aqui como **interesses de estudo**, não como alegações de experiência profissional.
+\`C\` \`GCC\` \`Terminal\`
 
-## `04` — PROJETOS SELECIONADOS
+### [Sistema Bancário Simples](https://github.com/JoniLavorat/Sistema-Banc-rio-Simples)
+Aplicação de console com operações bancárias básicas, funções, validação de entradas e regras de negócio.
 
-### Sistemas e programação em C
+\`C\` \`Lógica\` \`Validação\`
 
-**[Tetris em C](https://github.com/JoniLavorat/tetris-em-c)**
+### [Simulação de Semáforo](https://github.com/JoniLavorat/Semaforo)
+Simulação em C com sequência de estados, temporização e saída colorida no terminal.
 
-Jogo para terminal desenvolvido em C11, sem dependências externas. Implementa peças, movimento, rotação, colisões e remoção de linhas. Inclui uma versão comentada para estudo.
+\`C\` \`Terminal\`
 
-`C11` `GCC` `Clang` `Terminal I/O`
+### [Banco de Dados — Academia Monstro](https://github.com/JoniLavorat/Banco-de-Dados-Academia-Monstro)
+Projeto de banco de dados relacional com operações de cadastro e consulta.
 
-```sh
-make
-./tetris
-```
+\`SQL\` \`MySQL\` \`Modelagem relacional\`
 
-**[Sistema Bancário Simples](https://github.com/JoniLavorat/Sistema-Banc-rio-Simples)**
+### Outros projetos
+- [Validador de Senhas](https://github.com/JoniLavorat/Validador-de-senhas) — validação de critérios de senha com interface web.
+- [Pokédex Iterativa](https://github.com/JoniLavorat/Pokedex-Iterativa) — aplicação JavaScript integrada a uma API.
+- [Guitar Shop](https://github.com/JoniLavorat/Guitar-Shop) · [Projeto ONG](https://github.com/JoniLavorat/projeto-ong) — projetos de desenvolvimento web.
 
-Aplicação de console com autenticação demonstrativa e operações de consulta de saldo, depósito e saque. Explora funções, ponteiros, validação de entradas e regras de negócio.
+## Em evolução
 
-`C` `Functions` `Input Validation` `Control Flow`
+Aprofundando conhecimentos em **C, estruturas de dados, sistemas operacionais, Linux/UNIX e desenvolvimento back-end**.
 
-**[Simulação de Semáforo](https://github.com/JoniLavorat/Semaforo)**
+## Contato
 
-Simulação em C com estados sequenciais, contagem regressiva, temporização e códigos ANSI para colorir a saída no terminal.
-
-`C` `ANSI Escape Codes` `Terminal` `POSIX`
-
-**[Banco de Dados — Academia Monstro](https://github.com/JoniLavorat/Banco-de-Dados-Academia-Monstro)**
-
-Projeto relacional para cadastro e consulta de alunos, com operações de criação, leitura, atualização e exclusão de registros.
-
-`MySQL` `SQL` `Relational Modeling` `CRUD`
-
-### Aplicações e desenvolvimento web
-
-**[Gerador e Validador de CPF](https://github.com/JoniLavorat/Projeto-de-Estudo)**
-
-Exercícios de algoritmo em Python e uma pequena interface web para gerar e verificar dígitos de CPF em ambiente de testes.
-
-`Python` `JavaScript` `HTML` `Algorithms`
-
-**[Validador de Senhas](https://github.com/JoniLavorat/Validador-de-senhas)**
-
-Interface web que avalia critérios de complexidade em tempo real, acompanhada de um exercício equivalente em Python.
-
-`Python` `HTML` `CSS` `JavaScript`
-
-**[Pokédex Iterativa](https://github.com/JoniLavorat/Pokedex-Iterativa)**
-
-Aplicação web que consulta a PokéAPI e apresenta busca e navegação entre Pokémon.
-
-`JavaScript` `REST API` `HTML` `CSS`
-
-**[Guitar Shop](https://github.com/JoniLavorat/Guitar-Shop)** · **[Projeto ONG](https://github.com/JoniLavorat/projeto-ong)**
-
-Projetos front-end com foco em estruturação de páginas, navegação, responsividade, interação e acessibilidade.
-
-`HTML` `CSS` `JavaScript` `UI/UX`
-
-## `05` — UM PROGRAMA, UMA IDEIA
-
-Uma referência aos exemplos mínimos que ajudam a aprender C:
-
-```c
-#include <stdio.h>
-
-int main(void)
-{
-    puts("Hello, world.");
-    return 0;
-}
-```
-
-Entender o que acontece em cada linha é uma boa base para construir sistemas maiores.
-
-## `06` — CONTRIBUTION SNAKE
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake-dark.svg" alt="Animação da cobrinha nas contribuições do GitHub" width="100%" />
-  </picture>
-</p>
-
-## `07` — CONTATO
-
-<p align="center">
-  <a href="https://github.com/JoniLavorat">github.com/JoniLavorat</a>
-</p>
+- GitHub: [github.com/JoniLavorat](https://github.com/JoniLavorat)
+- Repositórios: [ver projetos](https://github.com/JoniLavorat?tab=repositories)
 
 ---
 
-<p align="center">
-  <code>END OF FILE</code><br />
-  <sub>Built with curiosity, C-minded thinking and respect for the fundamentals.</sub>
-</p>
+<p align="center"><code>simplicity · clarity · fundamentals</code></p>
