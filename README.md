@@ -1,103 +1,142 @@
-<!-- Cabeçalho animado -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff88&height=220&section=header&text=Walter%20Lavorat&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20%C2%B7%20SQL%20%C2%B7%20C%20%7C%20Back-end&descSize=20&descColor=00ff88&descAlignY=60" alt="Cabeçalho"/>
-</p>
-
-<!-- Texto digitando (animado) -->
-<p align="center">
-  <a href="https://github.com/JoniLavorat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00FF88&center=true&vCenter=true&width=720&lines=%3E+Desenvolvedor+Python+%26+SQL;%3E+Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;%3E+Construindo+APIs%2C+bancos+de+dados+e+automa%C3%A7%C3%B5es;%3E+Aberto+a+novas+oportunidades+%F0%9F%9A%80" alt="Digitando"/>
-  </a>
-</p>
+<!--
+  PROFILE README — Walter Lavorat
+  Visual concept: UNIX / Bell Labs / C / 1970s computing
+  IMPORTANT: keep the assets/ folder beside this README.md.
+-->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff88" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00ff88" alt="C"/>
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=mysql&logoColor=00ff88" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00ff88" alt="Git"/>
-  <img src="https://img.shields.io/badge/Status-Dispon%C3%ADvel-0d1117?style=for-the-badge&logoColor=00ff88&color=0d1117&labelColor=00ff88" alt="Disponível"/>
+  <img src="./assets/terminal-header.gif" alt="Walter Lavorat — terminal animado inspirado em UNIX" width="100%" />
+</p>
+
+<p align="center">
+  <strong>C · PYTHON · SQL</strong><br />
+  <sub>Systems fundamentals · Back-end development · Terminal applications</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JoniLavorat">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/JoniLavorat?tab=repositories">Projetos</a>
 </p>
 
 ---
 
-## 👾 // PROFILE_DATA
+## `01` — IDENTIFICAÇÃO
 
-- 📍 **Localização:** São Paulo, SP — Brasil
-- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas (Cruzeiro do Sul Virtual)
-- 💻 **Arsenal principal:** Python 🐍 (meus códigos deslizam e dão bote)
-- 🎯 **Foco atual:** Desenvolvimento Back-end, bancos de dados e boas práticas
-- 🎮 **Downtime:** quando não estou codando, estou distribuindo headshots no Counter-Strike (CS2)
+```text
+$ whoami
+walter-lavorat
 
----
+$ cat profile.txt
+Name      : Walter Joni Alves Lavorat
+Education : Análise e Desenvolvimento de Sistemas
+Focus     : C, Python, SQL, back-end e fundamentos de sistemas
+Location  : São Paulo, Brasil
+```
 
-## 🐍 // THE_PYTHON_SNAKE (Contribuições)
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, interessado em compreender como o software funciona desde seus fundamentos: lógica, estruturas de dados, organização do código, entrada e saída, persistência e execução de programas.
+
+Tenho desenvolvido projetos práticos com **C, Python e SQL**, explorando programação estruturada, modularização, validação de dados e aplicações executadas no terminal.
+
+## `02` — PRINCÍPIOS DE ENGENHARIA
+
+- **Simplicidade:** resolver problemas com estruturas claras e objetivas.
+- **Fundamentos:** compreender tipos, memória, funções, fluxo de controle e dados.
+- **Confiabilidade:** validar entradas e tratar cenários inesperados.
+- **Prática:** transformar conceitos de programação em aplicações executáveis.
+
+## `03` — LINGUAGENS & FERRAMENTAS
+
+<p align="center">
+  <img src="./assets/language-stack.svg" alt="Ícones de C, Python, MySQL, Git e GitHub" width="100%" />
+</p>
+
+| Área | Tecnologias e conceitos |
+|---|---|
+| Linguagens | `C` · `Python` · `SQL` |
+| Banco de dados | `MySQL` · modelagem relacional · operações CRUD |
+| C e terminal | `GCC` · `Clang` · `stdio.h` · entrada e saída |
+| Desenvolvimento | funções · estruturas de controle · validação · modularização |
+| Ferramentas | `Git` · `GitHub` · `VS Code` |
+
+### Temas de estudo
+
+`UNIX philosophy` · `C clássico` · `Assembly` · `Computer Architecture` · `Operating Systems` · `Command-line Interfaces`
+
+A tradição de Bell Labs, os sistemas UNIX e a obra de Dennis Ritchie são referências conceituais para este perfil. UNIX, Assembly e arquitetura de computadores aparecem aqui como **interesses de estudo**, não como alegações de experiência profissional.
+
+## `04` — PROJETOS SELECIONADOS
+
+### 🧩 [Tetris em C](https://github.com/JoniLavorat/tetris-em-c)
+
+Jogo para terminal desenvolvido em C padrão, sem dependências externas. Implementa representação de peças, movimento, rotação, colisões e remoção de linhas. O projeto inclui uma versão comentada para estudo.
+
+`C11` `GCC` `Clang` `Terminal I/O`
+
+```sh
+clang -std=c11 -Wall -Wextra -Wpedantic tetris.c -o tetris
+./tetris
+```
+
+### 💻 [Sistema Bancário Simples](https://github.com/JoniLavorat/Sistema-Banc-rio-Simples)
+
+Aplicação de console com autenticação simples e operações de consulta de saldo, depósito e saque. Explora decomposição em funções, validação de entradas e regras de negócio.
+
+`C` `Functions` `Input Validation` `Control Flow`
+
+### 🚦 [Simulação de Semáforo](https://github.com/JoniLavorat/Semaforo)
+
+Simulação em C com estados sequenciais, contagem regressiva, temporização e códigos ANSI para colorir a saída no terminal.
+
+`C` `ANSI Escape Codes` `Terminal` `Time Control`
+
+### 🗄️ [Banco de Dados — Academia Monstro](https://github.com/JoniLavorat/Banco-de-Dados-Academia-Monstro)
+
+Projeto relacional para cadastro e consulta de alunos, com operações de criação, leitura, atualização e exclusão de registros.
+
+`MySQL` `SQL` `Relational Modeling` `CRUD`
+
+### 🐍 [Gerador e Validador de CPF](https://github.com/JoniLavorat/Projeto-de-Estudo)
+
+Estudo em Python sobre algoritmos, cálculo dos dígitos verificadores e validação de dados.
+
+`Python` `Algorithms` `Data Validation`
+
+## `05` — UM PROGRAMA, UMA IDEIA
+
+Uma referência aos exemplos mínimos que ajudam a aprender C:
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    puts("Hello, world.");
+    return 0;
+}
+```
+
+Entender o que acontece em cada linha é uma boa base para construir sistemas maiores.
+
+## `06` — CONTRIBUTION SNAKE
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake.svg"/>
-    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/JoniLavorat/JoniLavorat/output/github-snake-dark.svg" alt="Animação da cobrinha nas contribuições do GitHub" width="100%" />
   </picture>
 </p>
 
----
-
-## 🛠️ // TECH_STACK
+## `07` — CONTATO
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,mysql,postgres,git,github,vscode&theme=dark" alt="Stack principal"/>
-</p>
-
-<p align="center"><sub>Também no meu radar:</sub></p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=django,docker,aws,js,html,css&theme=dark" alt="Stack complementar"/>
+  <a href="https://github.com/JoniLavorat">github.com/JoniLavorat</a>
 </p>
 
 ---
 
-## 🚀 // PROJETOS_EM_DESTAQUE
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| 🏋️ **Banco-de-Dados-Academia-Monstro** | Sistema de consulta de alunos com CRUD completo | `MySQL` `SQL` |
-| 🏦 **Sistema Bancário em C** | Simulação de operações bancárias para fixar lógica e estruturas | `C` |
-| 👤 **Reconhecimento Facial** | Detecção e identificação de rostos em imagens | `Python` `OpenCV` |
-
----
-
-## 📊 // SYSTEM_STATS
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoniLavorat&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9" alt="Estatísticas"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoniLavorat&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9" alt="Linguagens"/>
+  <code>END OF FILE</code><br />
+  <sub>Built with curiosity, C-minded thinking and respect for the fundamentals.</sub>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JoniLavorat&background=0d1117&ring=00ff88&fire=00ff88&currStreakLabel=00ff88&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&hide_border=true" alt="Sequência de contribuições"/>
-</p>
-
-<p align="center">
-  <img
-    src="./assets/activity-90d.svg"
-    width="100%"
-    alt="Atividade dos últimos 90 dias"
-  />
-</p>
-
----
-
-## 📫 // CONTATO
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/SEU-PERFIL/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff88" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:SEU-EMAIL@exemplo.com">
-    <img src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff88" alt="E-mail"/>
-  </a>
-</p>
-
-<p align="center"><i>"Compilando o futuro, uma linha de cada vez."</i> ⚡</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff88&height=100&section=footer" width="100%" alt="Rodapé"/>
