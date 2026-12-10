@@ -8,7 +8,10 @@
 
 <p align="center">
   <strong>Estudante de Análise e Desenvolvimento de Sistemas</strong><br />
-  Desenvolvedor em formação · Foco em C, Python e SQL
+  <strong>Desenvolvedor em formação · Foco em:</strong><br />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Linguagem C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
 </p>
 
 <p align="center">
