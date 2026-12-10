@@ -1,10 +1,10 @@
 <!-- Professional profile | UNIX-inspired minimal layout -->
 
 <p align="center">
-  <img src="./assets/terminal-header.gif" alt="Walter Lavorat — UNIX terminal visual" width="100%" />
+  <img src="./assets/terminal-header.gif" alt="Walter J. A. Lavorat — UNIX terminal visual" width="100%" />
 </p>
 
-<h1 align="center">Walter Lavorat</h1>
+<h1 align="center">Walter J. A. Lavorat</h1>
 
 <p align="center">
   <strong>Estudante de Análise e Desenvolvimento de Sistemas</strong><br />
