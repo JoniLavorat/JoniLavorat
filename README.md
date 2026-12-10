@@ -35,14 +35,39 @@ Utilizo projetos práticos para consolidar conceitos, exercitar a organização 
 | Ferramentas | Git · GitHub · GCC · Clang · VS Code |
 | Ambiente | Linux / UNIX · terminal |
 
-## Projetos selecionados
+---
 
-### [Tetris em C](https://github.com/JoniLavorat/tetris-em-c)
-Jogo de terminal desenvolvido em C11. Implementa geração de peças, movimentação, rotação, detecção de colisões e remoção de linhas. Inclui instruções de compilação com GCC e Clang e workflow de CI para verificar a compilação.
+## Projeto em destaque
 
-**Repositório:** [github.com/JoniLavorat/tetris-em-c](https://github.com/JoniLavorat/tetris-em-c)
+### [Tetris em C — versão modular](https://github.com/JoniLavorat/tetris-C)
 
-**Tecnologias:** C11 · GCC · Clang · Make · GitHub Actions
+<p align="center">
+  <a href="https://github.com/JoniLavorat/tetris-C">
+    <img src="https://img.shields.io/badge/Projeto%20principal-Tetris%20em%20C-00A86B?style=for-the-badge&logo=github&logoColor=white" alt="Projeto em destaque: Tetris em C" />
+  </a>
+  <img src="https://img.shields.io/badge/Linguagem-C-blue?style=for-the-badge&logo=c&logoColor=white" alt="Linguagem C" />
+  <img src="https://img.shields.io/badge/Build-Make-lightgrey?style=for-the-badge&logo=gnu&logoColor=black" alt="Build com Make" />
+</p>
+
+Jogo de terminal desenvolvido em C, com interface colorida e arquitetura modular. O projeto reúne mecânicas clássicas do Tetris e recursos de interação em tempo real, servindo como exercício prático de lógica, estruturas de dados e organização de software.
+
+**Principais recursos**
+- Menu principal e seleção de dificuldade: Easy, Medium e Hard.
+- Queda automática das peças e velocidade progressiva por nível.
+- Movimentação, rotação, colisões e remoção de linhas.
+- Pontuação, recorde persistido em arquivo e prévia da próxima peça.
+- Pausa e retomada durante a partida.
+- Leitura de teclado e controle de tempo no terminal.
+
+**Organização técnica:** código separado em módulos `.c` e `.h`, com `Makefile` para compilar o projeto.
+
+**Tecnologias:** C · POSIX · ANSI escape codes · Clang · Make
+
+<p align="center">
+  <a href="https://github.com/JoniLavorat/tetris-C"><strong>Explorar repositório e código-fonte →</strong></a>
+</p>
+
+## Outros projetos
 
 ### [Sistema Bancário Simples](https://github.com/JoniLavorat/Sistema-Banc-rio-Simples)
 Aplicação de console que exercita lógica de programação, funções, validação de entradas e implementação de regras de negócio.
